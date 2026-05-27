@@ -1,0 +1,5 @@
+bucket,outstanding_amount,invoice_count
+Current (not due),190239.01,67
+1-30 days overdue,125852.2,36
+31-60 days overdue,23032.32,6
+60+ days overdue,29143.37,5
